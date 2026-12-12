@@ -71,7 +71,7 @@ $HelperApps = @(
     @{
         Name    = 'Coach Dave Delta'
         Enable  = $true
-        Path    = 'C:\Users\selam\AppData\Local\CoachDaveDelta\Coach Dave Delta.exe'
+        Path    = "$env:LOCALAPPDATA\CoachDaveDelta\Coach Dave Delta.exe"
         Process = 'Coach Dave Delta'
     },
     @{
