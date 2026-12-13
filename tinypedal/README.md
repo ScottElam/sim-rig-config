@@ -6,7 +6,7 @@ UI layout and widget config for LMU.
 
 | Item | Value |
 |---|---|
-| TinyPedal version | _fill in_ |
+| TinyPedal version | 2.54.0 (2026-12-13) |
 
 ## Active Widgets
 

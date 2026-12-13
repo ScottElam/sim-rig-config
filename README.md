@@ -46,6 +46,7 @@ sim-rig-config/
 ├── bios/           BIOS version notes and key settings
 ├── stream-deck/    Button profiles and layout exports
 ├── fanatec/        FFB profiles and button mapping notes
+├── inventory/      Software inventory per PC (generated) + changelog
 └── tools/          Other software: rF2 shared memory plugin, LMU Analyzer
 ```
 

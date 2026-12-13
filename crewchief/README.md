@@ -6,7 +6,7 @@ Config and voice pack notes.
 
 | Item | Value |
 |---|---|
-| CrewChief version | _fill in_ |
+| CrewChief version | 4.19.6.2 (2026-12-13) |
 | Voice pack | _fill in_ |
 | Speech Platform | Microsoft Server Speech Platform (retained — required for voice recognition) |
 

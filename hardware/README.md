@@ -25,9 +25,9 @@
 | Component | Version | Date Updated |
 |---|---|---|
 | BIOS | | |
-| iCUE | | |
-| Fanatec driver | | |
-| NVIDIA driver | | |
+| iCUE | 5.54.46 | 2026-12-13 |
+| Fanatec driver | 1.7.2.3 | 2026-12-13 |
+| NVIDIA driver | 621.24 | 2026-12-13 |
 | LMU | | |
 
 ## Cable Notes
