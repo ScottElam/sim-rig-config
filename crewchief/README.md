@@ -17,4 +17,8 @@ Config and voice pack notes.
 | Spotter enabled | _fill in_ | — |
 | Fuel strategy | _fill in_ | — |
 
+## Dependencies
+
+- Reads LMU data through the rF2 Shared Memory Map Plugin (TonyWhitley fork). See [`../tools/README.md`](../tools/README.md).
+
 > Commit `CrewChiefV4.settings` to `config/` after tuning.

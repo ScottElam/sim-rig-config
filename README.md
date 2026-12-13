@@ -45,7 +45,8 @@ sim-rig-config/
 ├── lmu/            Game config and car setups
 ├── bios/           BIOS version notes and key settings
 ├── stream-deck/    Button profiles and layout exports
-└── fanatec/        FFB profiles and button mapping notes
+├── fanatec/        FFB profiles and button mapping notes
+└── tools/          Other software: rF2 shared memory plugin, LMU Analyzer
 ```
 
 ## Notes
