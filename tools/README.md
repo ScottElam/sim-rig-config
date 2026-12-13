@@ -8,14 +8,16 @@ A game-side plugin (DLL) that copies rFactor 2 engine internals into shared memo
 
 | Repo | Status | Used by |
 |---|---|---|
-| [TheIronWolfModding/rF2SharedMemoryMapPlugin](https://github.com/TheIronWolfModding/rF2SharedMemoryMapPlugin) | Original. Last release v3.7.15.1 (Mar 2023); appears inactive | Formerly TinyPedal |
-| [TonyWhitley/rF2SharedMemoryMapPlugin](https://github.com/TonyWhitley/rF2SharedMemoryMapPlugin) | Current. GPL-3.0 | TinyPedal, Crew Chief (also lists SimHub, Second Monitor, others as clients) |
+| [TheIronWolfModding/rF2SharedMemoryMapPlugin](https://github.com/TheIronWolfModding/rF2SharedMemoryMapPlugin) | Original. Last release v3.7.15.1 (Mar 2023); appears inactive | TinyPedal (default for its RF2 API) |
+| [TonyWhitley/rF2SharedMemoryMapPlugin](https://github.com/TonyWhitley/rF2SharedMemoryMapPlugin) | Current. GPL-3.0 | Crew Chief; TinyPedal via `memory_map_prefix` (v2.53.0+) (also lists SimHub, Second Monitor, others as clients) |
 
 Notes:
 
 - Crew Chief ships its own copy of the DLL and overwrites the installed one, so the Crew Chief–bundled version is effectively what's running.
 - Plugin options are set in `CustomPluginVariables.json` in the game's `UserData/player/` folder.
 - Use only one copy of the plugin. If TinyPedal or Crew Chief can't see data after a game or app update, check the DLL version first.
+- **TinyPedal v2.53.0 (2026-11-06)** added a `memory_map_prefix` option to its RF2 API settings so it can read from the TonyWhitley build (`RF2.3.8.SharedMemoryMapPlugin.dll`, the one Crew Chief uses). Leave it blank if you're using the original `rFactor2SharedMemoryMapPlugin64.dll`.
+- For LMU on Windows, TinyPedal's default "LMU" API reads LMU's own built-in shared memory and needs no plugin. The plugin and `memory_map_prefix` matter only if TinyPedal is set to its RF2 API (or on Linux).
 
 | Item | Value |
 |---|---|
